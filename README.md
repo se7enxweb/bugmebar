@@ -62,3 +62,4 @@ To use this add some code to `pagelayout.tpl` in your design extension:
         </script>
     {/literal}
 
+**Official status:** Officially Approved for Exponential 6.
